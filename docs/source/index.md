@@ -9,7 +9,6 @@ FlareForge is a companion effect to ElementForge that creates optical lens flare
 installation
 editor
 controls
-licensing
 troubleshooting
 build
 ```

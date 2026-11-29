@@ -1,10 +1,8 @@
 # Troubleshooting
 
-| Problem | Solution |
+| Symptom | Fix |
 | --- | --- |
-| Effect missing | Check the plug-in is in the After Effects `Plug-ins` folder, and restart After Effects. |
-| "License required" on render | Activate ElementForge using a [Gumroad key or an offline license file](licensing.md). |
-| Black or empty output | The composition must be 8 or 16 bpc. Make sure the scene has an object. |
-| Imported OBJ is grey | Put the `.mtl` and textures beside the `.obj`, or use **Link MTL…**. |
-| HDRI rejected | Panoramas must be equirectangular (2:1). |
-| Controller not created | Select the layer with the effect first, then use the [controller script](animating.md#3d-controller) if needed. |
+| Effect missing from the menu | Check the bundle is in the `Plug-ins` folder of the running AE version and restart AE. Keep a single installed copy. |
+| Flare renders nothing | Check the license (**License / Activate…**), the **Intensity** value, and that the source is inside the frame. In *Layer luminance* mode, lower the **Luminance Threshold**. |
+| Flare is on black | **Output** is set to *Flare on black*; choose *Add to layer* or *Transparent flare*. |
+| Interface is in the wrong language | Install the other build (see [Installation](installation.md)) and restart After Effects. |

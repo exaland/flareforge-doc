@@ -1,4 +1,4 @@
-project = "ElementForge"
+project = "FlareForge"
 author = "Exaland Concept"
 copyright = "Exaland Concept. All rights reserved."
 

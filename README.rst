@@ -1,7 +1,7 @@
-ElementForge
-============
+FlareForge
+==========
 
-ElementForge is a native 3D effect for Adobe After Effects on Apple Silicon Macs.
+FlareForge creates optical lens flares in Adobe After Effects on Apple Silicon Macs.
 The English user guide is in `docs/source/index.md <docs/source/index.md>`_.
 
 Build the documentation locally with Python 3.13::
